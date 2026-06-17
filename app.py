@@ -34,7 +34,7 @@ HTML = """<!DOCTYPE html>
 </head>
 <body>
     <div class="card">
-        <h1>🚀 CI/CD 部署成功！陈锦鸿 2440664308</h1>
+        <h1>🚀 CI/CD 部署成功！史宇翔 2440664340</h1>
         <p class="version">Flask App v1.0 | Python {{ python_version }}</p>
         <div class="status">✅ 服务运行正常</div>
         <div class="info">
